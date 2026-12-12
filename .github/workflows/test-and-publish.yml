@@ -3,6 +3,8 @@ name: test-and-publish
 on: 
   pull_request:
   push:
+    branches-ignore: ["trunk"]
+    tags: ["**"]
 
 jobs:
   build:
